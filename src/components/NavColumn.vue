@@ -1,13 +1,15 @@
 <template>
   <div class="nav-column">
-    <div class="title has-text-centered">
+    <div v-if="contents.name" class="title has-text-centered">
       {{ contents.name }}
     </div>
-    <img 
+    <img
+      v-if="contents.image"
       class="profile"
       :src="contents.image"
     />
     <vue-markdown
+      v-if="contents.shortcontact"
       class="content has-text-centered"
       :source="contents.shortcontact"
     ></vue-markdown>

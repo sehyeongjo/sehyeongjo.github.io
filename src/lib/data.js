@@ -27,6 +27,7 @@ function toMarkdown({ title, isList, sectionItems }) {
 }
 
 export async function getData() {
+  // Supabase's public read policies exclude hidden rows, including embedded section items.
   const [contents, sections, publications] = await Promise.all([
     select('contents', 'select=id,content'),
     select('sections', 'select=id,title,is_list,section_items(content)&order=position&section_items.order=position'),

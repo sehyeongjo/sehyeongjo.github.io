@@ -56,7 +56,8 @@ export default {
   },
   methods: {
     emphasizeMe(text) {
-      return text.replace(this.contents.name, `**${this.contents.name}**`);
+      const { name } = this.contents;
+      return name ? text.replace(name, `**${name}**`) : text;
     }
   },
 }
