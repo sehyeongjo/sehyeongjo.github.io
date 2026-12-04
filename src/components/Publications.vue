@@ -16,7 +16,7 @@
         />
         <div class="info">
           <strong>
-            {{ publication.title }}
+            {{ publication.preprint === true ? '[preprint] ' : '' }}{{ publication.title }}
           </strong>
           <br />
           <vue-markdown

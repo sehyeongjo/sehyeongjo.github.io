@@ -33,7 +33,8 @@ create table publications (
   short_booktitle text not null default '',
   links text not null default '',
   thumbnail text not null default '',
-  visibility boolean not null default true
+  visibility boolean not null default true,
+  preprint boolean not null default false
 );
 
 -- Public bucket for images; publications.thumbnail and contents 'image' hold the file name.
